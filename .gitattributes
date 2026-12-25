@@ -1,0 +1,8 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.bat text eol=crlf
+*.bb text eol=crlf
+*.bmx text eol=crlf
+*.bmp binary
+*.wav binary

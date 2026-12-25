@@ -1,0 +1,20 @@
+# Local Python environment and build outputs
+.venv/
+.venv-old/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+dist/
+build/
+*.spec
+
+# Private player data and local settings
+settings.json
+scores/
+Scores/
+original/legacy_hiscores.dat
+*.log
+
+# OS-generated files
+Thumbs.db
+.DS_Store
